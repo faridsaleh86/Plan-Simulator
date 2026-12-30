@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#a22c3d">
+<title>شبیه‌ساز پلن درآمدی</title>
+<style>
+:root{--cream:#fef7f4;--card:#fef7f4;--tx:#2b1a1e;--mut:#7a6268;--ac:#a22c3d;--yl:#f7cd5c;--bd:#ecdcdf}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:#a22c3d;color-scheme:light}
+body{margin:0;min-height:100vh;color:var(--tx);font:15px/1.8 Tahoma,"Segoe UI",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(160deg,#b13548 0%,#a22c3d 45%,#8c2234 100%)}
+main{max-width:880px;margin:auto;padding:max(14px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:4px 0 8px}
+.top h1{margin:0;color:var(--cream);font-size:23px;line-height:1.5}
+.top .sub{margin:2px 0 0;color:rgba(254,247,244,.82);font-size:14px}
+.logo{width:88px;height:auto;flex:none;border-radius:12px;box-shadow:0 2px 10px rgba(40,5,15,.35)}
+h2{display:flex;align-items:center;gap:8px;font-size:16px;margin:0 0 12px;color:var(--ac)}
+h2::before{content:"";width:4px;height:17px;border-radius:2px;background:var(--yl)}
+.sub{margin:0 0 8px}
+.card{background:var(--card);border-radius:12px;padding:14px;margin:12px 0;box-shadow:0 4px 14px rgba(40,5,15,.28)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+label{display:block;font-size:13px;color:var(--mut);margin-bottom:2px}
+input,select{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--bd);border-radius:8px;background:#fff;color:var(--tx);font:inherit;font-size:16px}
+input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+input{direction:ltr;text-align:right}
+button{margin-top:8px;min-height:40px;padding:6px 16px;border:0;border-radius:8px;background:var(--ac);color:#fff;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+button:disabled{opacity:.55;cursor:wait}
+small{display:block;margin-top:4px;font-size:12px;color:var(--mut);line-height:1.6}
+.res{background:rgba(162,44,61,.06);border-inline-start:4px solid var(--yl);border-radius:8px;padding:8px 12px}
+.res b{display:block;font-size:19px;color:var(--ac);overflow-wrap:anywhere}
+.res span{font-size:13px;color:var(--mut)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;direction:ltr}
+th,td,td::before{unicode-bidi:plaintext}
+th,td{padding:7px 8px;border-bottom:1px solid var(--bd);text-align:center}
+th{color:var(--ac);font-weight:700;font-size:13px}
+thead th{background:rgba(162,44,61,.09)}
+tbody tr:nth-child(even){background:rgba(162,44,61,.045)}
+tbody td:first-child{font-weight:700;color:var(--ac)}
+tfoot th,tfoot td{font-weight:700;border-top:2px solid var(--ac);border-bottom:0}
+footer.card{text-align:center;color:var(--mut);font-size:14px;margin-top:16px}
+footer p{margin:0 0 8px}
+footer .sp{display:inline-block;direction:ltr;max-width:100%;overflow-wrap:anywhere;padding:10px 18px;border-radius:999px;background:var(--yl);color:#4a1620;text-decoration:none;font-weight:700;font-size:13px}
+@media(max-width:640px){
+  .top h1{font-size:19px}
+  .logo{width:64px}
+  table{font-size:11.5px}
+  th,td{padding:6px 3px;white-space:nowrap}
+  th{white-space:normal;font-size:11px;line-height:1.4}
+}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+<div><h1>شبیه‌ساز پلن درآمدی</h1>
+<p class="sub">مقادیر را تغییر دهید؛ همه‌ی نتایج همان لحظه دوباره محاسبه می‌شوند.</p></div>
+<img class="logo" alt="Ma" src="data:image/webp;base64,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">
+</header>
+
+<section class="card">
+<h2>محاسبه‌ی سود مرکب</h2>
+<div class="grid">
+<div><label for="cap">میزان سرمایه (دلار)</label><input id="cap" type="number" step="any" inputmode="decimal" value="100"></div>
+<div><label for="rate">سود ماهانه‌ی ربات (٪)</label><input id="rate" type="number" step="any" inputmode="decimal" value="7"></div>
+<div><label for="yrs">تعداد سال‌ها</label><input id="yrs" type="number" step="any" inputmode="decimal" value="5"></div>
+</div>
+<div class="res" style="margin-top:14px"><b id="cres"></b><span id="cnote"></span></div>
+</section>
+
+<section class="card">
+<h2>تنظیمات</h2>
+<div class="grid">
+<div><label for="plan">پلن دلاری</label><select id="plan"><option value="100">۱۰۰ دلار</option><option value="300" selected>۳۰۰ دلار</option></select></div>
+<div><label for="pv">ارزش هر پوینت روزانه (دلار)</label><input id="pv" type="number" step="any" inputmode="decimal" value="3"></div>
+<div><label for="usd">قیمت دلار (تومان)</label><input id="usd" type="number" step="any" inputmode="decimal" value="285620"><button id="rf" type="button">به‌روزرسانی قیمت</button><small id="st"></small></div>
+<div><label for="hp">قیمت هر پوینت هیرو (دلار)</label><input id="hp" type="number" step="any" inputmode="decimal" value="60"></div>
+<div><label for="lp">قیمت هر پوینت لجند (دلار)</label><input id="lp" type="number" step="any" inputmode="decimal" value="450"></div>
+<div><label for="kp">قیمت هر پوینت نایت (دلار)</label><input id="kp" type="number" step="any" inputmode="decimal" value="2000"></div>
+</div>
+</section>
+
+<section class="card">
+<h2>جدول ماهانه</h2>
+<div class="tw"><table>
+<thead><tr><th>ماه</th><th>نفرات</th><th>هر سمت ($)</th><th>پوینت روزانه</th><th>دلار ($)</th><th>تومان</th></tr></thead>
+<tbody id="rows"></tbody>
+<tfoot><tr><th colspan="4">جمع</th><td id="sumD" data-label="جمع (دلار)"></td><td id="sumT" data-label="جمع (تومان)"></td></tr></tfoot>
+</table></div>
+</section>
+
+<section class="card">
+<h2>مجموع دریافتی سال اول</h2>
+<div class="grid" id="totals"></div>
+<p class="sub" style="margin-top:12px">هر مرحله به مجموع مرحله‌ی قبل اضافه می‌شود.</p>
+</section>
+
+<footer class="card">
+<p>این وب‌اپ توسط فرید برای تیم پلاسما آماده شده</p>
+<span class="sp">Sponsor name : farid_saleh</span>
+</footer>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+const F=new Intl.NumberFormat('fa-IR',{maximumFractionDigits:0});
+const F2=new Intl.NumberFormat('fa-IR',{maximumFractionDigits:2});
+const v=id=>parseFloat($(id).value)||0;
+
+function calc(){
+  const plan=v('plan'),pv=v('pv'),usd=v('usd');
+  const start=plan/20,cap=plan*15;
+  let rows='',sD=0;
+  for(let m=1;m<=12;m++){
+    const side=plan*2**(m-1);
+    const pts=m<=9?start*2**(m-1):cap;
+    const d=pv*pts;
+    sD+=d;
+    rows+=`<tr><td data-label="ماه">${F.format(m)}</td><td data-label="نفرات">${F.format(2**m)}</td><td data-label="هر سمت ($)">${F.format(side)}</td><td data-label="پوینت روزانه">${F.format(pts)}</td><td data-label="دلار ($)">${F.format(d)}</td><td data-label="تومان">${F.format(d*usd)}</td></tr>`;
+  }
+  $('rows').innerHTML=rows;
+  $('sumD').textContent=F.format(sD);
+  $('sumT').textContent=F.format(sD*usd);
+
+  const hero=v('hp')*30*12, legend=v('lp')*7*12, knight=v('kp')*30*12;
+  const steps=[['فقط پلن',sD],['پلن + هیرو',sD+hero],['+ لجند',sD+hero+legend],['+ نایت',sD+hero+legend+knight]];
+  $('totals').innerHTML=steps.map(([n,d])=>`<div class="res"><span>${n}</span><b>${F.format(d*usd)} تومان</b><span>${F.format(d)} دلار</span></div>`).join('');
+
+  const c=v('cap'),r=v('rate'),y=v('yrs');
+  const out=c*Math.pow(1+r/100,y*12);
+  const yearly=(Math.pow(1+r/100,12)-1)*100;
+  $('cres').textContent=F2.format(out)+' دلار';
+  $('cnote').textContent=`${F2.format(c?out/c:0)} برابر سرمایه؛ سود ماهانه‌ی ${F2.format(r)}٪ معادل حدود ${F.format(yearly)}٪ در سال است.`;
+}
+document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc));
+
+async function live(){
+  const st=$('st'),btn=$('rf');
+  btn.disabled=true;st.textContent='در حال دریافت قیمت…';
+  try{
+    const ctrl=new AbortController(),to=setTimeout(()=>ctrl.abort(),10000);
+    const r=await fetch('https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json',{signal:ctrl.signal,cache:'no-store'});
+    clearTimeout(to);
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    const j=await r.json();
+    const d=(j.data||[]).find(x=>x.symbol==='USD_IRR_FREE');
+    if(!d||d.currency!=='IRT'||!(d.price>10000))throw new Error('داده نامعتبر');
+    $('usd').value=d.price;calc();
+    st.textContent='قیمت زنده: '+F.format(d.price)+' تومان، '+(d.timestamp_jalali||'')+(d.stale?' (ممکن است قدیمی باشد)':'')+' | منبع: tgju.org';
+  }catch(e){
+    st.textContent='قیمت لحظه‌ای دریافت نشد ('+(e.name==='AbortError'?'پاسخی نیامد':e.message)+')؛ عدد را دستی وارد کنید.';
+  }
+  btn.disabled=false;
+}
+$('rf').addEventListener('click',live);
+calc();
+live();
+</script>
+</body>
+</html>
